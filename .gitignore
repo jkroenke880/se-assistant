@@ -1,0 +1,28 @@
+# Real client data (keep private)
+clients/*
+!clients/example-client/
+
+# Real todos and tracker (keep private)
+todos.md
+sfdc-notes-tracker.md
+
+# Memory files (personal)
+.claude/memory/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+.temp/
